@@ -1,17 +1,22 @@
 # Code Visualiser
 
-An interactive Python code visualiser that demonstrates program execution step by step.
+An interactive Python code visualiser that shows how code behaves step by step, as you type it, without needing to run it.
 
 **Tech stack:** React, JavaScript, Python, FastAPI, Pydantic
 
+## How it works
+
+- The frontend sends what you type to the backend through an API.
+- The backend analyses the code (Python AST and tracing) and tells the frontend which visual reaction to play.
+- The frontend animates each step; you can play, pause and replay the animation.
+
 ## Highlights
 
-- Visualises variable creation and value changes during execution.
+- Visualises variable creation and value changes.
 - Demonstrates conditional statements and loops.
 - Displays function calls and the call stack.
-- Supports step-by-step execution with play, pause and replay.
-- Shows program output and execution errors.
-- Uses Python AST and tracing to track program execution.
+- Step-by-step animation with play, pause and replay.
+- Highlights incorrect logic separately.
 
 ## About this project
 
