@@ -1,30 +1,37 @@
 # Code Visualiser
 
-An interactive Python code visualizer that demonstrates program execution step by step.
+An interactive Python code visualiser that demonstrates program execution step by step.
 
-**Tech Stack:** React, JavaScript, Python, FastAPI, Pydantic.
+**Tech stack:** React, JavaScript, Python, FastAPI, Pydantic
 
 ## Highlights
 
-- Visualizes variable creation and value changes during execution.
+- Visualises variable creation and value changes during execution.
 - Demonstrates conditional statements and loops.
-- Displays function calls and call stack.
-- Supports step-by-step execution, play, pause and replay.
+- Displays function calls and the call stack.
+- Supports step-by-step execution with play, pause and replay.
 - Shows program output and execution errors.
 - Uses Python AST and tracing to track program execution.
 
+## About this project
+
+The design and logic are my own; parts of the code were AI-assisted.
+
 ## How to run
 
-**Backend:**
+**Backend**
 
-    cd "C:\CODE VISUALIZED"
-    pip install fastapi uvicorn pydantic
-    uvicorn server:app --reload
+```
+pip install fastapi uvicorn pydantic
+uvicorn server:app --reload
+```
 
-**Frontend:**
+**Frontend**
 
-    cd frontend
-    npm install
-    npm run dev
+```
+cd frontend
+npm install
+npm run dev
+```
 
-Open the local URL provided by Vite in your browser.
+Open the local URL printed by Vite in your browser.
